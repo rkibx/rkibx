@@ -1,14 +1,14 @@
 ![React Banner](https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExNXg4ZWxsemlsZ3FkOGJieG96YTkyMmZhejlncDlzbzRvdDY5OGIyeSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/du3J3cXyzhj75IOgvA/giphy.gif)
 
-# Hi 👋, I'm Abdullah Al Rakib
+# Hi 👋, I'm Rakib
 
-### A passionate MERN stack developer from Bangladesh
+### A passionate developer from Bangladesh
 
 ---
 
 ## 💜 About Me
 
-I am an undergraduate student from Rajshahi, Bangladesh. I started working on web development from July 2023. During this time, I have learned the fundamentals of frontend web development and have endeavored to strengthen my basic knowledge in this field. I have also worked on a couple of projects. I intend to work on more projects and further explore the intricacies of web development.
+I started working on web development from July 2023. During this time, I have learned the fundamentals of frontend web development and have worked hard to strengthen my basic knowledge in this field. I have also worked on a couple of projects. I intend to work on more projects and further explore the intricacies of web development.
 
 ---
 
