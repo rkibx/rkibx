@@ -30,7 +30,7 @@ I started working on web development from July 2023. During this time, I have le
 ## 💜 Contact Me
 
 - 📩 **Email:** [abdullahalrakib366@gmail.com](mailto:abdullahalrakib366@gmail.com)
-- 🔗 **LinkedIn:** [Abdullah Al Rakib](https://www.linkedin.com/in/rakibmerndev/)
+
 
 ---
 
