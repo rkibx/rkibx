@@ -21,9 +21,9 @@ I started working on web development from July 2023. During this time, I have le
 
 
 
- ![Rakib's GitHub stats](https://github-readme-stats-fast.vercel.app/api?username=rakibmerndev&show_icons=true&theme=github_dark)
+ ![Rakib's GitHub stats](https://github-readme-stats-fast.vercel.app/api?username=rkibx&show_icons=true&theme=github_dark)
 
-  ![GitHub Languages](https://github-languages-card.vercel.app/api/top-languages?username=rakibmerndev&theme=dark)
+  ![GitHub Languages](https://github-languages-card.vercel.app/api/top-languages?username=rkibx&theme=dark)
 
 ---
 
@@ -38,7 +38,7 @@ I started working on web development from July 2023. During this time, I have le
 
 ### MetaBlog
 
-**Repository:** [Click Here](https://github.com/RakibMERNDev/MetaBlog-Web-App)
+**Repository:** [Click Here](https://github.com/rkibx/MetaBlog-Web-App)
 
 **Features:**
 - Registered users can create and update their blogs
@@ -53,7 +53,7 @@ I started working on web development from July 2023. During this time, I have le
 
 A blood donation management web application
 
-**Repository:** [Click Here](https://github.com/RakibMERNDev/Life-Flow-Donor-Web-App)
+**Repository:** [Click Here](https://github.com/rkibx/Life-Flow-Donor-Web-App)
 
 **Features:**
 - Three user roles: Donor, Admin, and Volunteer
@@ -66,7 +66,7 @@ A blood donation management web application
 
 ### Taskify
 
-**Repository:** [Click Here](https://github.com/rakibmerndev/Taskify-Web-App)
+**Repository:** [Click Here](https://github.com/rkibx/Taskify-Web-App)
 
 **Features:**
 - Create, update, and delete tasks from your dashboard after registration
